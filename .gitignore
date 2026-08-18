@@ -1,0 +1,9 @@
+# Editor and runtime artefacts — nothing here belongs in the repo
+*.swp
+*.swo
+*~
+*.sif
+*.out
+*.log
+__pycache__/
+.ipynb_checkpoints/
