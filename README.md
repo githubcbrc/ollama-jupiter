@@ -8,10 +8,10 @@ cluster.
 Clone this repo on your own machine, then copy just the scripts to Ibex:
 
 ```bash
-git clone https://github.com/githubcbrc/ollama-jupiter.git
-cd ollama-jupiter
-ssh <user>@glogin.ibex.kaust.edu.sa 'mkdir -p ~/ollama-jupiter'
-scp -p scripts/* <user>@glogin.ibex.kaust.edu.sa:~/ollama-jupiter/
+git clone https://github.com/githubcbrc/ollama-jupyter.git
+cd ollama-jupyter
+ssh <user>@glogin.ibex.kaust.edu.sa 'mkdir -p ~/ollama-jupyter'
+scp -p scripts/* <user>@glogin.ibex.kaust.edu.sa:~/ollama-jupyter/
 ```
 
 Re-run that `scp` any time you pull an update.
@@ -20,7 +20,7 @@ Re-run that `scp` any time you pull an update.
 
 ```bash
 ssh <user>@glogin.ibex.kaust.edu.sa
-cd ~/ollama-jupiter && ./submit.sh
+cd ~/ollama-jupyter && ./submit.sh
 ```
 
 The first run downloads ~15 GB of container and ~16 GB of models before it
