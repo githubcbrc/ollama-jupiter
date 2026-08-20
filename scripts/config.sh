@@ -1,7 +1,7 @@
 # Settings. Override by exporting before running submit.sh.
 IBEX_LOGIN=${IBEX_LOGIN:-glogin.ibex.kaust.edu.sa}
 ROOT=${ROOT:-/ibex/user/$USER/ollama-jupyter}
-IMAGE=${IMAGE:-docker://adilsalhi/ollama-jupyter:latest}
+IMAGE=${IMAGE:-docker://krccl/ollama-jupyter:latest}
 SIF=${SIF:-$ROOT/container/ollama-jupyter.sif}
 
 JOB_TIME=${JOB_TIME:-04:00:00}
